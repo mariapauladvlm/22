@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dalton e Vaz Licurgo Martins & Maria Paula Seixas da Silva</title>
+    
+    <style>
+        body {
+            background-color: #0b1d3a; /* azul escuro */
+            color: white;
+            font-family: "Times New Roman", Times, serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-top: 40px;
+        }
+
+        .mensagem {
+            margin-top: 80px; /* aproximadamente 4 linhas */
+            font-size: 20px;
+        }
+
+        img {
+            margin-top: 40px;
+            max-width: 300px;
+            border-radius: 10px;
+        }
+
+        .botao-musica {
+            margin-top: 30px;
+        }
+
+        button {
+            background-color: white;
+            color: #0b1d3a;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #d3d3d3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>❤️ Dalton e Vaz Licurgo Martins & Maria Paula Seixas da Silva ❤️</h1>
+
+    <div class="mensagem">
+        Desde 22 de agosto de 2025 que você faz meu coração acelerar.<br>
+        Eu te amo, meu par perfeito, minha alma gêmea.
+    </div>
+
+    <!-- Foto -->
+    <div>
+        <img src="foto.jpg" alt="Nossa Foto">
+    </div>
+
+    <!-- Música -->
+    <div class="botao-musica">
+        <audio id="musica">
+            <source src="musica.mp3" type="audio/mpeg">
+            Seu navegador não suporta áudio.
+        </audio>
+
+        <button onclick="document.getElementById('musica').play()">
+            ▶️ Tocar Música
+        </button>
+    </div>
+
+</body>
+</html>
